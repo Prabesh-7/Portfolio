@@ -25,7 +25,7 @@ const Hero = () => {
                 I&apos;m <span className="text-emerald-600">&lt;Prabesh/&gt;</span>
               </h1>
               <h2 className="text-xl md:text-2xl text-gray-600 font-medium">
-                Aspiring Software Engineer and AI enthusiast
+                Aspiring Software Developer
               </h2>
             </div>
 
@@ -44,13 +44,13 @@ const Hero = () => {
                 View My Work
                 <ArrowRight size={18} className="ml-2 group-hover:translate-x-1 transition-transform duration-200" />
               </a>
-              <a
+              {/* <a
                 href="/resume.pdf"
                 className="inline-flex items-center justify-center px-6 py-3 border-2 border-emerald-600 text-emerald-600 font-medium rounded-lg hover:bg-emerald-600 hover:text-white transition-colors duration-200"
               >
                 <Download size={18} className="mr-2" />
                 Download CV
-              </a>
+              </a> */}
             </div>
 
             {/* Social Links */}

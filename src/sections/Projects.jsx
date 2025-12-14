@@ -10,7 +10,9 @@ const Projects = () => {
       technologies: ["Java Servlets", "JSP", "MySQL", "HTML/CSS"],
       icon: ShoppingCart,
       gradient: "from-blue-500 to-purple-600",
-      category: "Full Stack Web App"
+      category: "Full Stack Web App",
+      code: "https://github.com/Prabesh-7/Sneaker-Ecommerce"
+      
     },
     {
       id: 2,
@@ -38,7 +40,8 @@ const Projects = () => {
       icon: ShoppingCart,
       gradient: "from-emerald-500 to-blue-600",
       category: "Frontend Web App"
-    }
+    },
+
   ];
 
   return (
@@ -115,6 +118,8 @@ const Projects = () => {
                       <Github size={16} className="mr-2" />
                       Code
                     </button>
+       
+
                   </div>
                 </div>
               </div>
